@@ -1,0 +1,26 @@
+# AURA Media Downloader - Python Dependencies
+# Install: pip install -r requirements.txt
+# Then: playwright install chromium
+
+# Web Framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+
+# Browser Automation
+playwright==1.49.0
+
+# HTTP Client
+aiohttp==3.11.10
+aiofiles==24.1.0
+
+# Settings & Validation
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# Database
+aiosqlite==0.20.0
+sqlalchemy==2.0.36
+
+# Utilities
+python-multipart==0.0.20
+httpx==0.28.1
